@@ -1,0 +1,842 @@
+canonical_identifier: bkk:krp/KR3ei055/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ei055/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 達生編
+  identifiers:
+    krp: KR3ei055
+  tags:
+    kr-categories: KR3ei
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ei055.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ei055_000-jc.yaml, hash: 'sha256:fd78d3ac7b94aa077eb9354e9d9d12d3e9163ca03a0e121c0b620897a29b6e38'}
+  - {seq: 1, filename: KR3ei055_001-jc.yaml, hash: 'sha256:c659ade9dba9fa420fc7b4ec52d91de485d7dfaa611a2e43557295828a70a147'}
+  - {seq: 2, filename: KR3ei055_002-jc.yaml, hash: 'sha256:f26924faa26457866e774452501d44ad0f2c131929bf9d3ad6c70357bf0c17ef'}
+  - {seq: 3, filename: KR3ei055_003-jc.yaml, hash: 'sha256:13cb67f5b6f0dd3378a6544004953bacbdeaeb132ea3c0c704fc523b41d049cb'}
+  - {seq: 0, filename: KR3ei055_000-jc.yaml, hash: 'sha256:f255918c7a4942504e27a64893f92eb9b5febe710c0942a2cde323a0d05c6fcf'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ei055_000-jc.markers.yaml, hash: 'sha256:4bee38f6432a15b9ffeddc54a5618631a92ef7599e2951a8396a5fd2db01d0b6'}
+  - {seq: 1, role: markers, filename: assets/KR3ei055_001-jc.markers.yaml, hash: 'sha256:01080441c83d0e61618ce17732a81efc72735278390ebad155afb00152170872'}
+  - {seq: 2, role: markers, filename: assets/KR3ei055_002-jc.markers.yaml, hash: 'sha256:f81c0f5fbb4aff521979f14564402223e9cf47941021a54627513e51c251ff64'}
+  - {seq: 3, role: markers, filename: assets/KR3ei055_003-jc.markers.yaml, hash: 'sha256:7944783616d001aa46f6599d944f41d3c118d58c4d0b15f23d869d37b0e6ad3b'}
+  - {seq: 0, role: markers, filename: assets/KR3ei055_000-jc.markers.yaml, hash: 'sha256:4bee38f6432a15b9ffeddc54a5618631a92ef7599e2951a8396a5fd2db01d0b6'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 1332
+  label: 重印達生福幼二編序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d3.h1s1
+    span:
+    - front
+    - 1332
+    - 1532
+  label: 刪節廣布序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d4.h1s1
+    span:
+    - body
+    - 0
+    - 197
+  label: 原引
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d5.h1s1
+    span:
+    - body
+    - 197
+    - 970
+  label: 大意
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ei055_jc_001-d6.h1s1
+    span:
+    - body
+    - 0
+    - 4191
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ei055_jc_001-d6d2
+    span:
+    - body
+    - 2
+    - 347
+  label: 原生
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei055_jc_001-d6d3
+    span:
+    - body
+    - 347
+    - 3074
+  label: 臨產
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei055_jc_001-d6.d3d24
+    span:
+    - body
+    - 1649
+    - 3074
+  label: 附薛氏治法
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ei055_jc_001-d6d4
+    span:
+    - body
+    - 3074
+    - 3267
+  label: 宜忌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei055_jc_001-d6d5
+    span:
+    - body
+    - 3267
+    - 3662
+  label: 試痛
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei055_jc_001-d6d6
+    span:
+    - body
+    - 3662
+    - 4191
+  label: 驗案
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei055_jc_002-d7.h1s1
+    span:
+    - body
+    - 0
+    - 3840
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ei055_jc_002-d7d2
+    span:
+    - body
+    - 2
+    - 346
+  label: 保胎
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei055_jc_002-d7d3
+    span:
+    - body
+    - 346
+    - 666
+  label: 飲食
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei055_jc_002-d7d4
+    span:
+    - body
+    - 666
+    - 817
+  label: 小產
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei055_jc_002-d7d5
+    span:
+    - body
+    - 817
+    - 1624
+  label: 產後
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei055_jc_002-d7d6
+    span:
+    - body
+    - 1624
+    - 1734
+  label: 胎死腹中
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei055_jc_002-d7d7
+    span:
+    - body
+    - 1734
+    - 1910
+  label: 胞衣不下
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei055_jc_002-d7d8
+    span:
+    - body
+    - 1910
+    - 2020
+  label: 乳少
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei055_jc_002-d7d9
+    span:
+    - body
+    - 2020
+    - 2404
+  label: 格言
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei055_jc_002-d7d10
+    span:
+    - body
+    - 2404
+    - 3840
+  label: 方藥
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei055_jc_003-d8.h1s1
+    span:
+    - body
+    - 0
+    - 1568
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ei055_jc_003-d8d2
+    span:
+    - body
+    - 2
+    - 528
+  label: 附方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei055_jc_003-d8d3
+    span:
+    - body
+    - 528
+    - 1568
+  label: 附小兒方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d9.h1s1
+    span:
+    - body
+    - 0
+    - 2008
+  label: 補遺
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d9d2
+    span:
+    - body
+    - 2
+    - 36
+  label: 胎前保護
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d9d3
+    span:
+    - body
+    - 36
+    - 332
+  label: 產後調理
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d9d4
+    span:
+    - body
+    - 332
+    - 431
+  label: 臨產需用
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d9d5
+    span:
+    - body
+    - 431
+    - 574
+  label: 經驗良方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d9d6
+    span:
+    - body
+    - 574
+    - 856
+  label: 毓胎避忌
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d9d7
+    span:
+    - body
+    - 856
+    - 1335
+  label: 逐月忌日開列於下
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d9d8
+    span:
+    - body
+    - 1335
+    - 1529
+  label: 稀痘仙方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d9d9
+    span:
+    - body
+    - 1529
+    - 1731
+  label: 墮胎惡報
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d9d10
+    span:
+    - body
+    - 1731
+    - 2008
+  label: 附達生編濟驗
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d10.h1s1
+    span:
+    - body
+    - 2008
+    - 3067
+  label: 保產心法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d10d2
+    span:
+    - body
+    - 2012
+    - 3067
+  label: 懷孕部
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d10.d2d4
+    span:
+    - body
+    - 2135
+    - 2336
+  label: 戒交媾
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d10.d2d5
+    span:
+    - body
+    - 2336
+    - 2378
+  label: 戒惱怒
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d10.d2d6
+    span:
+    - body
+    - 2378
+    - 2528
+  label: 戒安逸
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d10.d2d7
+    span:
+    - body
+    - 2528
+    - 2571
+  label: 戒暖熱
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d10.d2d8
+    span:
+    - body
+    - 2571
+    - 2631
+  label: 戒猛藥
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d10.d2d9
+    span:
+    - body
+    - 2631
+    - 2674
+  label: 戒驚駭
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d10.d2d10
+    span:
+    - body
+    - 2674
+    - 2794
+  label: 戒放縱
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d10.d2d11
+    span:
+    - body
+    - 2794
+    - 2983
+  label: 調理脾胃
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d10.d2d12
+    span:
+    - body
+    - 2983
+    - 3067
+  label: 常服條芩湯
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.h1s1
+    span:
+    - body
+    - 3067
+    - 6051
+  label: 全嬰心法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11d2
+    span:
+    - body
+    - 3071
+    - 4665
+  label: 初生部
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d2d6
+    span:
+    - body
+    - 3108
+    - 3141
+  label: 拭口穢法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d2d7
+    span:
+    - body
+    - 3141
+    - 3260
+  label: 洗兒法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d2d8
+    span:
+    - body
+    - 3260
+    - 3487
+  label: 斷臍帶法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d2d9
+    span:
+    - body
+    - 3487
+    - 3597
+  label: 裹臍法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d2d10
+    span:
+    - body
+    - 3597
+    - 3685
+  label: 護臍法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d2d11
+    span:
+    - body
+    - 3685
+    - 3805
+  label: 藏胞衣法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d2d12
+    span:
+    - body
+    - 3805
+    - 4192
+  label: 開口法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d2d13
+    span:
+    - body
+    - 4192
+    - 4278
+  label: 去上齶白泡法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d2d14
+    span:
+    - body
+    - 4278
+    - 4464
+  label: 三朝復洗兒法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d2d15
+    span:
+    - body
+    - 4464
+    - 4528
+  label: 繃補法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d2d16
+    span:
+    - body
+    - 4528
+    - 4665
+  label: 剃胎頭法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11d3
+    span:
+    - body
+    - 4665
+    - 6051
+  label: 變患部
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d4
+    span:
+    - body
+    - 4721
+    - 4774
+  label: 治生下不動
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d5
+    span:
+    - body
+    - 4774
+    - 4924
+  label: 治無聲
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d6
+    span:
+    - body
+    - 4924
+    - 4986
+  label: 治大小便不通
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d7
+    span:
+    - body
+    - 4986
+    - 5023
+  label: 治不食乳及不大小便
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d8
+    span:
+    - body
+    - 5023
+    - 5098
+  label: 治馬牙
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d9
+    span:
+    - body
+    - 5098
+    - 5159
+  label: 治重舌
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d10
+    span:
+    - body
+    - 5159
+    - 5190
+  label: 治肚臍突出法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d11
+    span:
+    - body
+    - 5190
+    - 5239
+  label: 治臍風
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d12
+    span:
+    - body
+    - 5239
+    - 5304
+  label: 治遍身無皮
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d13
+    span:
+    - body
+    - 5304
+    - 5404
+  label: 治月內驚似中風
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d14
+    span:
+    - body
+    - 5404
+    - 5670
+  label: 痘家禁忌
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d15
+    span:
+    - body
+    - 5670
+    - 5850
+  label: 治婦人乳癰乳崖神方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d16
+    span:
+    - body
+    - 5850
+    - 5940
+  label: 治小兒吹乳法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d17
+    span:
+    - body
+    - 5940
+    - 5969
+  label: 治吹乳藥方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d11.d3d18
+    span:
+    - body
+    - 5969
+    - 6051
+  label: 下胞胎良方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d12.h1s1
+    span:
+    - body
+    - 6051
+    - 7087
+  label: 保赤編弁言
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d12d14
+    span:
+    - body
+    - 6362
+    - 6463
+  label: 看症服藥
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d12d15
+    span:
+    - body
+    - 6463
+    - 6997
+  label: 加減藥方法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d12d16
+    span:
+    - body
+    - 6997
+    - 7087
+  label: 催生呪符
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d13.h1s1
+    span:
+    - body
+    - 7087
+    - 9267
+  label: 勸戒殺吃素文
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d14.h1s1
+    span:
+    - body
+    - 9267
+    - 9752
+  label: 勸婦女戒殺文
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei055_jc_000-d15.h1s1
+    span:
+    - body
+    - 9752
+    - 10828
+  label: 節欲保身要義
+  type: section
+  level: 1
+hash: sha256:d5927946315d50c60264381589570e45a8ae4c878e68523a4403db389dbca03f
