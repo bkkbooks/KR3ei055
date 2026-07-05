@@ -17,16 +17,16 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ei055_000.yaml, hash: 'sha256:715f9ff1497c2131e94688793a6bbb1187ff43e1c60da9aff0d142243767b26a'}
-  - {seq: 1, filename: KR3ei055_001.yaml, hash: 'sha256:8f61f86f727ecf9861276a53228cfc338737d7466f0501f01803b70db80db38c'}
-  - {seq: 2, filename: KR3ei055_002.yaml, hash: 'sha256:c3e730987d430bc3a55fae1eed94a187dfd6eaff3546bd5af1eb11a6e3180318'}
-  - {seq: 3, filename: KR3ei055_003.yaml, hash: 'sha256:87fbb1749bce6f1a197df2638451bf6ab202e360e482da306483c6ddd0ac803c'}
-  - {seq: 0, filename: KR3ei055_000.yaml, hash: 'sha256:715f9ff1497c2131e94688793a6bbb1187ff43e1c60da9aff0d142243767b26a'}
+  - {seq: 0, filename: KR3ei055_000.yaml, hash: 'sha256:f255918c7a4942504e27a64893f92eb9b5febe710c0942a2cde323a0d05c6fcf'}
+  - {seq: 1, filename: KR3ei055_001.yaml, hash: 'sha256:c659ade9dba9fa420fc7b4ec52d91de485d7dfaa611a2e43557295828a70a147'}
+  - {seq: 2, filename: KR3ei055_002.yaml, hash: 'sha256:f26924faa26457866e774452501d44ad0f2c131929bf9d3ad6c70357bf0c17ef'}
+  - {seq: 3, filename: KR3ei055_003.yaml, hash: 'sha256:13cb67f5b6f0dd3378a6544004953bacbdeaeb132ea3c0c704fc523b41d049cb'}
+  - {seq: 0, filename: KR3ei055_000.yaml, hash: 'sha256:f255918c7a4942504e27a64893f92eb9b5febe710c0942a2cde323a0d05c6fcf'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ei055_000.markers.yaml, hash: 'sha256:4e4af03199bc1e94010ed619c03ee5a051af787df1ef146a05f5ae9e8ed23dda'}
-  - {seq: 1, role: markers, filename: assets/KR3ei055_001.markers.yaml, hash: 'sha256:65d4616acf6fa7ea7afe2e2882ca4373c3b1585dd67e6e7f1fa322d6e53d0d09'}
-  - {seq: 2, role: markers, filename: assets/KR3ei055_002.markers.yaml, hash: 'sha256:77ef1aa252e9237768d377eaf48bf64250f9692f7c2c26ffdb7e3e31099cc72f'}
-  - {seq: 3, role: markers, filename: assets/KR3ei055_003.markers.yaml, hash: 'sha256:fdc1388a7d1f535bc11584efb7c4ea12eb9aa0eeedb5aff84c99eff23b969fdb'}
+  - {seq: 0, role: markers, filename: assets/KR3ei055_000.markers.yaml, hash: 'sha256:5872c3a99297bda3eb355bcb7db34e5865f640d496c8891e57555cec5a1a144b'}
+  - {seq: 1, role: markers, filename: assets/KR3ei055_001.markers.yaml, hash: 'sha256:0e8c9cb670ace808ce87fd0b2c74577ccc5f9839b1c29622ee9e7822b6eb015e'}
+  - {seq: 2, role: markers, filename: assets/KR3ei055_002.markers.yaml, hash: 'sha256:74a96814d61edc442c6e49e8ea23d536a772a761ebcc1a9110f250511d2919e3'}
+  - {seq: 3, role: markers, filename: assets/KR3ei055_003.markers.yaml, hash: 'sha256:fa13d4c598a2d25c7ce64560831a8645a1a6b11a8edb67c13d044f6f49a42996'}
 table_of_contents:
 - ref:
     seq: 0
@@ -838,7 +838,4 @@ table_of_contents:
   label: 節欲保身要義
   type: section
   level: 1
-hash: sha256:e0b16d6b771c548f46f2aba4eb6c3c846fbb3ddbf2ec486fb315bab5f3d1150c
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:3282b3590037d53639043577db517e1967da87ddbb67e246486e97905ad54853
