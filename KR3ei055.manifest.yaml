@@ -23,10 +23,10 @@ assets:
   - {seq: 3, filename: KR3ei055_003.yaml, hash: 'sha256:a563f927cad4b29a89b9482ebfe26f4c1d4a8af1c71e11ebcaed048e5bc3858c'}
   - {seq: 0, filename: KR3ei055_000.yaml, hash: 'sha256:b142e711115ac4ae7cb62f018ca87dfa87f47acaa534e19005fc9047bab2eb70'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ei055_000.markers.yaml, hash: 'sha256:19a7c15b26fde7d02f6f1e5a324e6c783cb82e1ac9628d34216b9e798c0240ac'}
+  - {seq: 0, role: markers, filename: assets/KR3ei055_000.markers.yaml, hash: 'sha256:53a74358b11476be2b60efedf98adbff087a142ab1fb55e6511739aa229e56ce'}
   - {seq: 1, role: markers, filename: assets/KR3ei055_001.markers.yaml, hash: 'sha256:3a1bcffcb6b3889b3d8de33f9a46cbfc0c5342f2c322246120b2f362231f3cad'}
-  - {seq: 2, role: markers, filename: assets/KR3ei055_002.markers.yaml, hash: 'sha256:d7f6ef3268445a105645fda2f0d7a65be5114663c9576de82de9ca008f50542e'}
-  - {seq: 3, role: markers, filename: assets/KR3ei055_003.markers.yaml, hash: 'sha256:52ef825a7e6db1f31cd995e8383bff5bb7c78dd52dfe5d4fd269a793c038973c'}
+  - {seq: 2, role: markers, filename: assets/KR3ei055_002.markers.yaml, hash: 'sha256:8d43a1bc95378b54116bec586539a109f1709afd5aa5f27e4630d5ae61b13a46'}
+  - {seq: 3, role: markers, filename: assets/KR3ei055_003.markers.yaml, hash: 'sha256:2bedb43b38709f489c084aa1dba8aac587d4d4f1520a414712c34f7386d41529'}
 table_of_contents:
 - ref:
     seq: 0
@@ -838,7 +838,7 @@ table_of_contents:
   label: 節欲保身要義
   type: section
   level: 1
-hash: sha256:ae4cbf3c5557070e05cac00d378689cac7e66c8872973b46185d26ce46d8f2da
+hash: sha256:5635b16af689d0d976915f8dc71aa930ef828fd95f871314386e37a0816323a1
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
